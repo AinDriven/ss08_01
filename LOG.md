@@ -40,9 +40,9 @@ Mức AI: Có AI hỗ trợ soạn tài liệu. Đây không phải bản ghi m�
 
 ## 4. Lập plan
 
-- Tên tệp plan: chưa lập
-- `node check.mjs plan <tệp plan>`: chưa chạy
-- Điều thấy khi đọc plan: chưa lập
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan docs/plans/task-search-filter.md docs/specs/task-search-filter.md`: Kết quả: 7/7 mục đạt; có lệnh kiểm cho 19/19 tiêu chí.
+- Điều thấy khi đọc plan: plan tách chuẩn hóa, phân tích/lọc và kết nối endpoint thành ba task. Task kết nối có nhiều truy vấn endpoint, nhưng là bước tích hợp riêng sau hai tiện ích và có kết quả mong đợi cụ thể. Plan do AI hỗ trợ soạn, không phải output agent Antigravity.
 
 ## 5. Số liệu
 
