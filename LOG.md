@@ -32,10 +32,11 @@ Mức AI: Có AI hỗ trợ soạn tài liệu. Đây không phải bản ghi m�
 
 ## 3. Duyệt spec
 
-- Tên tệp spec: đang chuẩn bị `docs/specs/task-search-filter.md`
-- `node check.mjs spec <tệp spec>` lần đầu: chưa chạy
-- Điều đã sửa khi duyệt: chưa thực hiện
-- `node check.mjs spec <tệp spec>` sau khi sửa: chưa chạy
+- Tên tệp spec: `docs/specs/task-search-filter.md`
+- `node check.mjs spec docs/specs/task-search-filter.md`: Kết quả: 7/7 mục đạt (bản nháp do AI hỗ trợ soạn; không có bản agent Antigravity để ghi kết quả riêng)
+- Đối chiếu: so tiêu chí với `requester-notes.md`, `data/tasks.json` và route hiện tại; ghi rõ ngày biên, id #1-#6, kết quả rỗng, tham số lỗi và giữ mảng phản hồi. Người học cần tự duyệt nội dung trước khi nộp.
+- Điều đã sửa khi duyệt: không có phiên agent; tạo bản nháp từ tài liệu được cung cấp và rà từng trường hợp theo dữ liệu fixture.
+- `node check.mjs spec docs/specs/task-search-filter.md` sau rà soát: Kết quả: 7/7 mục đạt.
 
 ## 4. Lập plan
 
